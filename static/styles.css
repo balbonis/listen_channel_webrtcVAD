@@ -1,0 +1,8 @@
+
+body{background:#020617;color:white;font-family:sans-serif;}
+.container{max-width:700px;margin:auto;padding:20px;}
+.status{margin-top:10px;padding:10px;border-radius:8px;}
+.status-idle{background:#1e293b;}
+.status-listening{background:#0f766e;}
+.status-thinking{background:#ca8a04;}
+.status-speaking{background:#1d4ed8;}

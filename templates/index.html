@@ -1,0 +1,34 @@
+
+<!doctype html>
+<html>
+<head>
+  <title>listen_client_v5</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Hands-Free Voice Agent (VAD v5)</h1>
+
+    <label>
+      <input type="checkbox" id="handsFreeToggle"> Hands-Free Mode
+    </label>
+
+    <div id="aiStatus" class="status status-idle">
+        <span class="dot"></span>
+        <span class="label">Idle</span>
+    </div>
+
+    <p id="status"></p>
+
+    <h3>You said:</h3>
+    <pre id="userText"></pre>
+
+    <h3>AI Reply:</h3>
+    <pre id="replyText"></pre>
+
+    <audio id="replyAudio" controls></audio>
+  </div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
